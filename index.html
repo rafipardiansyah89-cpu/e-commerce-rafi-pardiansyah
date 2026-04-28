@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Denim Store</title>
+  <style>
+    body {font-family: Arial, sans-serif; margin:0; background:#f5f7fa;}
+    header {display:flex; justify-content:space-between; align-items:center; padding:15px 30px; background:#1e3a5f; color:#fff;}
+    nav a {color:#fff; margin:0 10px; text-decoration:none; font-weight:bold;}
+    nav a:hover {text-decoration:underline;}
+
+    .hero {background:url('https://via.placeholder.com/1200x400/1e3a5f/ffffff') center/cover no-repeat; color:#fff; text-align:center; padding:100px 20px;}
+    .hero h1 {font-size:42px; margin-bottom:10px;}
+    .hero p {font-size:18px; margin-bottom:20px;}
+    .hero button {padding:12px 25px; font-size:16px; background:#0d1b2a; color:#fff; border:none; border-radius:5px; cursor:pointer;}
+    .hero button:hover {background:#162d45;}
+
+    .produk {padding:40px; text-align:center;}
+    .produk h2 {color:#1e3a5f;}
+    .produk-grid {display:grid; grid-template-columns:repeat(auto-fit, minmax(220px,1fr)); gap:20px; margin-top:20px;}
+
+    .card {background:#fff; border-radius:12px; padding:15px; box-shadow:0 4px 10px rgba(0,0,0,0.1);}
+    .card img {width:100%; border-radius:10px;}
+    .card h3 {margin:10px 0 5px; color:#1e3a5f;}
+    .card p {color:#333;}
+    .card button {margin-top:10px; padding:10px; width:100%; background:#1e3a5f; color:#fff; border:none; border-radius:5px; cursor:pointer;}
+    .card button:hover {background:#16324d;}
+
+    footer {background:#0d1b2a; color:#fff; text-align:center; padding:20px; margin-top:20px;}
+  </style>
+</head>
+<body>
+
+<header>
+  <div><strong>RAFI STORE</strong></div>
+  <nav>
+    <a href="#">Home</a>
+    <a href="#">Produk</a>
+    <a href="#">Kategori</a>
+    <a href="#">Keranjang</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h1>Selamat Datang di rafi Store</h1>
+  <p>Koleksi denim terbaik dengan kualitas premium dan gaya modern</p>
+  <button>Belanja Sekarang</button>
+</section>
+
+<section class="produk">
+  <h2>Produk Unggulan</h2>
+  <div class="produk-grid">
+
+    <div class="card">
+      <img src="denim panzer.jpg" alt="Jaket Denim">
+      <h3>wingman denim panzer 23 0z</h3>
+      <p>Rp 1.250.000</p>
+      <button>Tambah ke Keranjang</button>
+    </div>
+
+    <div class="card">
+      <img src="denim hemp.jpg" alt="Celana Jeans Slim Fit">
+      <h3>wingman denim hemp series 23oz</h3>
+      <p>Rp 1.250.000</p>
+      <button>Tambah ke Keranjang</button>
+    </div>
+
+    <div class="card">
+      <img src="denim brown fire.jpg" alt="Kemeja Denim">
+      <h3>wingman brown fire series 17OZ</h3>
+      <p>Rp 1.100.000</p>
+      <button>Tambah ke Keranjang</button>
+    </div>
+
+    <div class="card">
+      <img src="denim sherman.jpg" alt="Celana Jeans Regular">
+      <h3>Wingman Sherman Series 23OZ</h3>
+      <p>Rp 1.250.000</p>
+      <button>Tambah ke Keranjang</button>
+    </div>
+
+  </div>
+</section>
+
+<footer>
+  <p>Kontak: rafistore@email.com | 08123456789</p>
+  <p>&copy; 2026 Denim Store. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
